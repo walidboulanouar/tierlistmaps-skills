@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "skill": "bingo-card",
+  "prompt": "Make an Apple keynote bingo card. Use the bingo-card skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 26,
+  "tool_calls": [
+    "shell: /bin/zsh -lc 'cat .agents/skills/bingo-card/SKILL.md'",
+    "create_map",
+    "add_items",
+    "get_map",
+    "get_map",
+    "show_map"
+  ],
+  "map_ids": [
+    "wojmy4bXOvFo"
+  ],
+  "reply": "**Apple Keynote Bingo** is ready. The 5\u00d75 card has 24 prompts, from an Apple Park flyover to \u201cOne more thing,\u201d and a \u201cGood morning!\u201d free center.\n\n[Open and edit the card](https://tierlistmaps.com/m/wojmy4bXOvFo?ref=mcp&client=codex#edit=<removed>) \u00b7 [Download PNG](https://tierlistmaps.com/m/wojmy4bXOvFo?download=png)\n\nThe card expires seven days after its last edit. Download the PNG to keep a copy.",
+  "date": "2026-12-08"
+}

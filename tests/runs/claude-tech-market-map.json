@@ -1,0 +1,19 @@
+{
+  "agent": "claude",
+  "skill": "tech-market-map",
+  "prompt": "Make a market map of the AI coding tools landscape. Use the tech-market-map skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 41,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "9h5vuoDVvWpV"
+  ],
+  "reply": "I made the market map: **\"The AI coding tools landscape\" (Dec 2026)**, with 40 tools in 7 categories.\n\n| Category | Tools |\n|---|---|\n| AI-native IDEs | Cursor, Windsurf, Zed, Kiro, Trae |\n| IDE assistants | GitHub Copilot, Cline, Roo Code, Kilo Code, Continue, Augment Code, Tabnine, JetBrains AI |\n| CLI agents | Claude Code, Codex, Gemini CLI, Amp, Aider, OpenCode, Warp, Goose |\n| Autonomous agents | Devin, Factory, Jules, OpenHands, Codegen, Cosine |\n| App builders | Lovable, Bolt, v0, Replit, Base44 |\n| Code review | CodeRabbit, Graphite, Greptile, Qodo |\n| Testing & QA | QA Wolf, Momentic, Meticulous, Diffblue |\n\n- **Edit link:** https://tierlistmaps.com/m/9h5vuoDVvWpV?ref=mcp&client=claude-code#edit=<removed> (you can drag tiles, click any text to edit it, and export from there)\n- **PNG:** https://tierlistmaps.com/m/9h5vuoDVvWpV?download=png\n\n**Things to check before you share it:**\n- **The list is from memory, not a fresh search.** I didn't run a web search, so this reflects what I knew as of mid-2026. Tools launched, renamed or acquired since then may be missing or out of date.\n- **Some logos are the parent company's.** Claude Code shows Anthropic's logo, Codex shows OpenAI's, Gemini CLI shows Google's, GitHub Copilot shows GitHub's and Goose shows Block's.\n- **The Roo Code logo may be missing.** None was found under its domain, so I switched it to the company's GitHub avatar. The site accepted the change but didn't confirm the image loaded, so check that tile.\n\nThe map is deleted after 7 days without edits, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

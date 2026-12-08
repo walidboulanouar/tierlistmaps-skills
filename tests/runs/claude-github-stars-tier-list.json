@@ -1,0 +1,23 @@
+{
+  "agent": "claude",
+  "skill": "github-stars-tier-list",
+  "prompt": "Rank the GitHub stars of the user simonw: the 30 most recent, tiered by how useful they look day to day. Use the github-stars-tier-list skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 70,
+  "tool_calls": [
+    "Skill",
+    "Bash",
+    "ToolSearch",
+    "Bash",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__update_items",
+    "Bash",
+    "mcp__tierlistmaps__show_map",
+    "Bash"
+  ],
+  "map_ids": [
+    "0hSPf4Zjx3W7"
+  ],
+  "reply": "I made a tier list of simonw's 30 most recent GitHub stars, ranked by how useful each looks day to day. The tiers are my judgment from each repo's description; I didn't try any of the tools. Each tile shows the project's own logo where it has a site, otherwise the owner's GitHub avatar.\n\n| Tier | Repos |\n|---|---|\n| **Daily** | aws-emulator, caveman, agent-safehouse, mlx-serve, mcpfs |\n| **Often** | gvisor, quicksand, archify, evener, engineering-notebook, tinybrowser |\n| **Handy** | wrapture, datasette-otel-viewer, elide, muru, chopin, ace, sandbox-kit-spec, wanix |\n| **Niche** | verus, global-law, ctf-agent, twelve-dollar-server-challenge, genanki-web, wine (OpenBSD), lm_understand-logs |\n| **Fun** | pelican-ride, nesformer, panache, samantha |\n\n- **Daily** is mostly local dev tooling: an AWS emulator, a local LLM server and tools for running coding agents more cheaply or safely.\n- **Fun** holds the novelty projects, like an ASCII pelican on a bicycle and an NES CPU built into a model's weights.\n- **samantha** has no description on GitHub, so its tile just says \"No description\".\n\n**Edit link:** https://tierlistmaps.com/m/0hSPf4Zjx3W7?ref=mcp&client=claude-code#edit=<removed> \u2014 you can drag tiles between tiers, click any text to edit it, and export a PNG.\n\n**PNG:** https://tierlistmaps.com/api/v1/maps/0hSPf4Zjx3W7/png, also saved here as `simonw-stars-tier-list.png`.\n\nThe online map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

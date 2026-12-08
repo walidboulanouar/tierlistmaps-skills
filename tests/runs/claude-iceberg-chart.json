@@ -1,0 +1,20 @@
+{
+  "agent": "claude",
+  "skill": "iceberg-chart",
+  "prompt": "Make the JavaScript iceberg. Use the iceberg-chart skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 36,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map",
+    "ToolSearch",
+    "mcp__tierlistmaps__update_items"
+  ],
+  "map_ids": [
+    "DCLd3h7kqXjv"
+  ],
+  "reply": "I made the JavaScript iceberg. It has 29 entries in five bands, and the deeper ones have a short hint underneath so people can look them up.\n\n- **Everyone knows:** not related to Java, made in 10 days, `0.1 + 0.2 !== 0.3`, `node_modules` is heavy, `[object Object]`\n- **Devs know:** `==` vs `===`, `NaN !== NaN`, what `this` refers to, `typeof null === \"object\"`, callback hell, the left-pad incident\n- **Seniors know:** originally named Mocha, microtasks run before macrotasks, the temporal dead zone, `[10,1,2].sort()` sorting as strings, sparse arrays, the Wat talk\n- **Spec readers know:** automatic semicolon insertion, `-0` and `Object.is`, `document.all` being falsy, Annex B, JSFuck, the `with` statement\n- **Only TC39 knows:** SmooshGate, `Symbol.unscopables`, ES4 being abandoned, \"don't break the web\", ShadowRealm, Records & Tuples being withdrawn\n\nI checked the obscure entries against what I know, not against sources. I corrected one hint I had got wrong (the `Symbol.unscopables` one) before finishing.\n\n**Edit link:** https://tierlistmaps.com/m/DCLd3h7kqXjv?ref=mcp&client=claude-code#edit=<removed>\nYou can drag entries around, click any text to change it, and export from there.\n\n**PNG:** https://tierlistmaps.com/m/DCLd3h7kqXjv?download=png\n\nThe site deletes the map 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

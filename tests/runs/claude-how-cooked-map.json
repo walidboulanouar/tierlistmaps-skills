@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "how-cooked-map",
+  "prompt": "Make a how cooked is your product launch map. Use the how-cooked-map skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 31,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "JsdK4QBlSAyo"
+  ],
+  "reply": "Your \"How cooked is your launch?\" map is ready, with all 28 habits placed.\n\n**Edit link:** https://tierlistmaps.com/m/JsdK4QBlSAyo?ref=mcp&client=claude-code#edit=<removed>\nYou can drag any habit to a new spot, click any text to change it, and export the image from there.\n\n**PNG:** https://tierlistmaps.com/m/JsdK4QBlSAyo?download=png\n\n**How it's set up:**\n- **Axes:** Cooked to Cracked across, and Gets ignored (bottom) to Gets users (top) up the side.\n- **Top right (Cracked and it works):** \"Personal DMs to 100 users\", \"Emailing your own users first\", \"Fixing onboarding before launch\" and \"Shipping a free tool first\".\n- **Bottom left (Cooked and it shows):** \"Soft launch for 14 months\", \"Launching on a Friday\" and \"Reddit post in 11 subreddits\" (banned in 10).\n- **Surprising spots:**\n  - \"Waiting until it's perfect\" is cracked but ignored, because a competitor shipped twice in the meantime.\n  - \"Begging for upvotes in Slack\" and \"Asking mom to retweet\" are cooked but they work.\n- **Logos:** Product Hunt, Hacker News, X and Reddit show their logos. Everything else is text.\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

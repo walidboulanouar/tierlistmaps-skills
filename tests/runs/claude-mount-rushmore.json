@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "mount-rushmore",
+  "prompt": "Make the Mount Rushmore of programming languages. Use the mount-rushmore skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 22,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "2gqUvcPMRJG9"
+  ],
+  "reply": "I made the Mount Rushmore of programming languages. The faces, from left to right:\n\n1. **C (1972):** most operating systems, compilers and runtimes are built on it.\n2. **Java (1995):** \"write once, run anywhere\" made it the default language of large companies.\n3. **Python (1991):** the main language for teaching, scripting, data science and AI.\n4. **JavaScript (1995):** the language of the web, and the only one that runs natively in every browser.\n\n**First runner-up: Lisp (1958).** It's the language with the strongest case for C's or Java's place. Lisp and **Fortran (1957)** are in the tray as honorable mentions, so you can drag either one onto the mountain.\n\n- **Edit link:** https://tierlistmaps.com/m/2gqUvcPMRJG9?ref=mcp&client=claude-code#edit=<removed>\n- **PNG:** https://tierlistmaps.com/m/2gqUvcPMRJG9?download=png\n\nJava, Python and Fortran use their official site logos. The pictures for C, JavaScript and Lisp came from a web image search and I didn't look at them, so check those three when you open the map. You can replace any picture in the editor.\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

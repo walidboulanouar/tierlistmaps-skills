@@ -1,0 +1,20 @@
+{
+  "agent": "claude",
+  "skill": "starter-pack",
+  "prompt": "Make the indie hacker starter pack. Use the starter-pack skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 45,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "ToolSearch",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "Wx9BYH8uUPyw"
+  ],
+  "reply": "I made **The indie hacker starter pack**. It has 9 tiles:\n\n1. **Stripe account, no customers** (Stripe logo)\n2. **Posts MRR screenshots on X**: \"$47 MRR, up 12%\" (X logo)\n3. **12 domains, 0 shipped** (Namecheap logo)\n4. **Launch day on Product Hunt**: \"#4 product of the day\" (Product Hunt logo)\n5. **Ships from a laptop in a caf\u00e9**\n6. **Notion roadmap nobody reads** (Notion logo)\n7. **Deployed on Vercel free tier** (Vercel logo)\n8. **\"Building in public\"**: \"Day 87 of 100\" (a text tile, on purpose)\n9. **Lisbon digital nomad era** (a free-license photo of a Lisbon tram)\n\nThe caf\u00e9 tile found no picture on the first search, so I searched again with \"laptop cafe\". The update went through without an error, but I haven't checked that it found a photo. If that tile is still plain text, you can add a picture in the editor.\n\n- **Edit link:** https://tierlistmaps.com/m/Wx9BYH8uUPyw?ref=mcp&client=claude-code#edit=<removed>. You can drag tiles, click any text to change it, and export from there.\n- **PNG:** https://tierlistmaps.com/m/Wx9BYH8uUPyw?download=png opens the map and downloads a 1080\u00d71350 image.\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

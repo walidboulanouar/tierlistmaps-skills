@@ -1,0 +1,427 @@
+{
+  "repo": "https://github.com/walidboulanouar/tierlistmaps-skills",
+  "updated": "2026-12-08",
+  "skills": [
+    {
+      "name": "tier-list-from-url",
+      "title": "Tier list from any page",
+      "blurb": "Paste a link to a list, an article or a ranking and get it back as a tier list with logos.",
+      "kind": "tier",
+      "prompt": "Make a tier list from https://en.wikipedia.org/wiki/List_of_Pixar_films (feature films only), ranked by how well each one holds up.",
+      "image": "examples/tier-list-from-url.png",
+      "example": {
+        "mapId": "suCLSablkdOV",
+        "url": "https://tierlistmaps.com/s/oi6d9jzlq0",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/tier-list-from-url && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tier-list-from-url/SKILL.md -o ~/.claude/skills/tier-list-from-url/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/tier-list-from-url && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tier-list-from-url/SKILL.md -o ~/.agents/skills/tier-list-from-url/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/tier-list-from-url",
+        "cursor": "mkdir -p ~/.cursor/skills/tier-list-from-url && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tier-list-from-url/SKILL.md -o ~/.cursor/skills/tier-list-from-url/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/tier-list-from-url"
+    },
+    {
+      "name": "github-stars-tier-list",
+      "title": "Rank my GitHub stars",
+      "blurb": "Give a GitHub username and get their starred repos as a tier list with owner avatars.",
+      "kind": "tier",
+      "prompt": "Rank the GitHub stars of the user simonw: the 30 most recent, tiered by how useful they look day to day.",
+      "image": "examples/github-stars-tier-list.png",
+      "example": {
+        "mapId": "0hSPf4Zjx3W7",
+        "url": "https://tierlistmaps.com/s/aexnyy6orn",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/github-stars-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/github-stars-tier-list/SKILL.md -o ~/.claude/skills/github-stars-tier-list/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/github-stars-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/github-stars-tier-list/SKILL.md -o ~/.agents/skills/github-stars-tier-list/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/github-stars-tier-list",
+        "cursor": "mkdir -p ~/.cursor/skills/github-stars-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/github-stars-tier-list/SKILL.md -o ~/.cursor/skills/github-stars-tier-list/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/github-stars-tier-list"
+    },
+    {
+      "name": "playlist-tier-list",
+      "title": "Rank my playlist",
+      "blurb": "Paste a Spotify, Apple Music or Last.fm export and get your artists or albums as a tier list.",
+      "kind": "tier",
+      "prompt": "Here is my playlist export (Exportify CSV): <pasted rows>. Rank the artists in it as a tier list.",
+      "image": "examples/playlist-tier-list.png",
+      "example": {
+        "mapId": "HPgVCQRSBk6h",
+        "url": "https://tierlistmaps.com/s/ehp1aykfq1",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/playlist-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/playlist-tier-list/SKILL.md -o ~/.claude/skills/playlist-tier-list/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/playlist-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/playlist-tier-list/SKILL.md -o ~/.agents/skills/playlist-tier-list/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/playlist-tier-list",
+        "cursor": "mkdir -p ~/.cursor/skills/playlist-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/playlist-tier-list/SKILL.md -o ~/.cursor/skills/playlist-tier-list/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/playlist-tier-list"
+    },
+    {
+      "name": "competitor-2x2",
+      "title": "Competitor 2x2 from a domain",
+      "blurb": "Give your domain, get your rivals on a positioning map with their logos.",
+      "kind": "quadrant",
+      "prompt": "Make a competitor 2x2 for linear.app.",
+      "image": "examples/competitor-2x2.png",
+      "example": {
+        "mapId": "wx3Z4j2ISlCw",
+        "url": "https://tierlistmaps.com/s/j202612yrk",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/competitor-2x2 && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/competitor-2x2/SKILL.md -o ~/.claude/skills/competitor-2x2/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/competitor-2x2 && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/competitor-2x2/SKILL.md -o ~/.agents/skills/competitor-2x2/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/competitor-2x2",
+        "cursor": "mkdir -p ~/.cursor/skills/competitor-2x2 && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/competitor-2x2/SKILL.md -o ~/.cursor/skills/competitor-2x2/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/competitor-2x2"
+    },
+    {
+      "name": "csv-country-map",
+      "title": "Map of countries from a CSV",
+      "blurb": "Paste a CSV with a country column and a number: get a colored map with a legend.",
+      "kind": "geo",
+      "prompt": "Map this CSV of population density in Europe: <pasted rows>.",
+      "image": "examples/csv-country-map.png",
+      "example": {
+        "mapId": "QvQMpOvzU4HI",
+        "url": "https://tierlistmaps.com/s/ivxtmd4xnl",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/csv-country-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/csv-country-map/SKILL.md -o ~/.claude/skills/csv-country-map/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/csv-country-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/csv-country-map/SKILL.md -o ~/.agents/skills/csv-country-map/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/csv-country-map",
+        "cursor": "mkdir -p ~/.cursor/skills/csv-country-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/csv-country-map/SKILL.md -o ~/.cursor/skills/csv-country-map/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/csv-country-map"
+    },
+    {
+      "name": "how-cooked-map",
+      "title": "How cooked is your X",
+      "blurb": "The viral \"how cooked is your stack\" map for any topic: 20 to 34 habits from cooked to cracked.",
+      "kind": "quadrant",
+      "prompt": "Make a how cooked is your product launch map.",
+      "image": "examples/how-cooked-map.png",
+      "example": {
+        "mapId": "JsdK4QBlSAyo",
+        "url": "https://tierlistmaps.com/s/vz0179v46y",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/how-cooked-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/how-cooked-map/SKILL.md -o ~/.claude/skills/how-cooked-map/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/how-cooked-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/how-cooked-map/SKILL.md -o ~/.agents/skills/how-cooked-map/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/how-cooked-map",
+        "cursor": "mkdir -p ~/.cursor/skills/how-cooked-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/how-cooked-map/SKILL.md -o ~/.cursor/skills/how-cooked-map/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/how-cooked-map"
+    },
+    {
+      "name": "alignment-chart",
+      "title": "Alignment chart of anything",
+      "blurb": "Put a show's characters, your team or your friends on the 3x3 alignment chart, and open it to a crowd vote.",
+      "kind": "grid",
+      "prompt": "Make an alignment chart of the main characters of The Office (US), and open it to a crowd vote.",
+      "image": "examples/alignment-chart.png",
+      "example": {
+        "mapId": "eHZDlupPyvH8",
+        "url": "https://tierlistmaps.com/s/0cf6zfebwi",
+        "agent": "Claude Code",
+        "date": "2026-12-08",
+        "crowdUrl": "https://alignmentchart.app/chart/test-the-office-us-alignment-chart"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/alignment-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/alignment-chart/SKILL.md -o ~/.claude/skills/alignment-chart/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/alignment-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/alignment-chart/SKILL.md -o ~/.agents/skills/alignment-chart/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/alignment-chart",
+        "cursor": "mkdir -p ~/.cursor/skills/alignment-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/alignment-chart/SKILL.md -o ~/.cursor/skills/alignment-chart/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/alignment-chart"
+    },
+    {
+      "name": "weekly-news-tier-list",
+      "title": "Weekly news tier list",
+      "blurb": "This week in any field, ranked from \"changes everything\" to \"already forgotten\".",
+      "kind": "tier",
+      "prompt": "Make a tier list of this week's AI news.",
+      "image": "examples/weekly-news-tier-list.png",
+      "example": {
+        "mapId": "xrUoLe9VVlsh",
+        "url": "https://tierlistmaps.com/s/zabzuc1mrm",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/weekly-news-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/weekly-news-tier-list/SKILL.md -o ~/.claude/skills/weekly-news-tier-list/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/weekly-news-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/weekly-news-tier-list/SKILL.md -o ~/.agents/skills/weekly-news-tier-list/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/weekly-news-tier-list",
+        "cursor": "mkdir -p ~/.cursor/skills/weekly-news-tier-list && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/weekly-news-tier-list/SKILL.md -o ~/.cursor/skills/weekly-news-tier-list/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/weekly-news-tier-list"
+    },
+    {
+      "name": "starter-pack",
+      "title": "Starter pack from a topic",
+      "blurb": "\"The indie hacker starter pack\": 6 to 9 framed items with captions, from one topic.",
+      "kind": "starter",
+      "prompt": "Make the indie hacker starter pack.",
+      "image": "examples/starter-pack.png",
+      "example": {
+        "mapId": "Wx9BYH8uUPyw",
+        "url": "https://tierlistmaps.com/s/1a92nkor7t",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/starter-pack && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/starter-pack/SKILL.md -o ~/.claude/skills/starter-pack/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/starter-pack && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/starter-pack/SKILL.md -o ~/.agents/skills/starter-pack/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/starter-pack",
+        "cursor": "mkdir -p ~/.cursor/skills/starter-pack && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/starter-pack/SKILL.md -o ~/.cursor/skills/starter-pack/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/starter-pack"
+    },
+    {
+      "name": "iceberg-chart",
+      "title": "Iceberg chart from a topic",
+      "blurb": "What everyone knows at the tip, what only insiders know at the bottom.",
+      "kind": "iceberg",
+      "prompt": "Make the JavaScript iceberg.",
+      "image": "examples/iceberg-chart.png",
+      "example": {
+        "mapId": "DCLd3h7kqXjv",
+        "url": "https://tierlistmaps.com/s/emxd9cq7hy",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/iceberg-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/iceberg-chart/SKILL.md -o ~/.claude/skills/iceberg-chart/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/iceberg-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/iceberg-chart/SKILL.md -o ~/.agents/skills/iceberg-chart/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/iceberg-chart",
+        "cursor": "mkdir -p ~/.cursor/skills/iceberg-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/iceberg-chart/SKILL.md -o ~/.cursor/skills/iceberg-chart/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/iceberg-chart"
+    },
+    {
+      "name": "classroom-activity",
+      "title": "Classroom sorting activity",
+      "blurb": "A teacher's ranking or sorting activity: students join with a code, sort the items, the class sees the results.",
+      "kind": "tier",
+      "prompt": "Make a sorting activity for my 6th grade science class: students sort the eight planets and Pluto into rocky planets, gas giants and ice giants.",
+      "image": "examples/classroom-activity.png",
+      "example": {
+        "mapId": "VXqCpdKE4Aoo",
+        "url": "https://tierlistmaps.com/s/29kw386mh4",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/classroom-activity && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/classroom-activity/SKILL.md -o ~/.claude/skills/classroom-activity/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/classroom-activity && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/classroom-activity/SKILL.md -o ~/.agents/skills/classroom-activity/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/classroom-activity",
+        "cursor": "mkdir -p ~/.cursor/skills/classroom-activity && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/classroom-activity/SKILL.md -o ~/.cursor/skills/classroom-activity/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/classroom-activity"
+    },
+    {
+      "name": "tech-market-map",
+      "title": "Tech stack market map",
+      "blurb": "A market map of any category, logos packed into labeled boxes.",
+      "kind": "marketmap",
+      "prompt": "Make a market map of the AI coding tools landscape.",
+      "image": "examples/tech-market-map.png",
+      "example": {
+        "mapId": "9h5vuoDVvWpV",
+        "url": "https://tierlistmaps.com/s/q5si8l88mu",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/tech-market-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tech-market-map/SKILL.md -o ~/.claude/skills/tech-market-map/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/tech-market-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tech-market-map/SKILL.md -o ~/.agents/skills/tech-market-map/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/tech-market-map",
+        "cursor": "mkdir -p ~/.cursor/skills/tech-market-map && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/tech-market-map/SKILL.md -o ~/.cursor/skills/tech-market-map/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/tech-market-map"
+    },
+    {
+      "name": "bracket",
+      "title": "Bracket from a list",
+      "blurb": "Seed a list into a bracket, play every matchup, and get the winner's path as a chart.",
+      "kind": "flow",
+      "prompt": "Make an 8-snack bracket and pick the winners yourself: pizza, tacos, sushi, ramen, burgers, dumplings, fries, nachos.",
+      "image": "examples/bracket.png",
+      "example": {
+        "mapId": "HsWc7f3PMiaa",
+        "url": "https://tierlistmaps.com/s/lsm0jbcgua",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/bracket && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bracket/SKILL.md -o ~/.claude/skills/bracket/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/bracket && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bracket/SKILL.md -o ~/.agents/skills/bracket/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/bracket",
+        "cursor": "mkdir -p ~/.cursor/skills/bracket && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bracket/SKILL.md -o ~/.cursor/skills/bracket/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/bracket"
+    },
+    {
+      "name": "stream-overlay",
+      "title": "Stream overlay with live votes",
+      "blurb": "Chat votes from their phones, the tier list fills on stream: an OBS browser source in one step.",
+      "kind": "tier",
+      "prompt": "Set up a live tier list vote of the Pokemon starters for my stream tonight.",
+      "image": "examples/stream-overlay.png",
+      "example": {
+        "mapId": "edKJ8sj2mAaq",
+        "url": "https://tierlistmaps.com/s/i1f1kmz0bl",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/stream-overlay && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/stream-overlay/SKILL.md -o ~/.claude/skills/stream-overlay/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/stream-overlay && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/stream-overlay/SKILL.md -o ~/.agents/skills/stream-overlay/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/stream-overlay",
+        "cursor": "mkdir -p ~/.cursor/skills/stream-overlay && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/stream-overlay/SKILL.md -o ~/.cursor/skills/stream-overlay/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/stream-overlay"
+    },
+    {
+      "name": "meme-chart",
+      "title": "Meme charts",
+      "blurb": "Bell curve, 5 levels of, how it started vs how it's going, hype cycle and Dunning-Kruger, from one line.",
+      "kind": "bell",
+      "prompt": "Make the bell curve meme about database choice: the dumb guy and the genius both say \"just use Postgres\".",
+      "image": "examples/meme-chart.png",
+      "example": {
+        "mapId": "mRNjafNYQXHo",
+        "url": "https://tierlistmaps.com/s/gn9g9yfze8",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/meme-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/meme-chart/SKILL.md -o ~/.claude/skills/meme-chart/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/meme-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/meme-chart/SKILL.md -o ~/.agents/skills/meme-chart/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/meme-chart",
+        "cursor": "mkdir -p ~/.cursor/skills/meme-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/meme-chart/SKILL.md -o ~/.cursor/skills/meme-chart/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/meme-chart"
+    },
+    {
+      "name": "spreadsheet-to-chart",
+      "title": "Turn a spreadsheet into a chart",
+      "blurb": "Paste rows from Sheets or Excel: get the right chart (2x2, tier list, leaderboard, radar, funnel, map).",
+      "kind": "quadrant",
+      "prompt": "Turn this into a chart: <pasted rows of 12 front end frameworks with GitHub stars, forks and open issues>.",
+      "image": "examples/spreadsheet-to-chart.png",
+      "example": {
+        "mapId": "MHdjvTTyPW8g",
+        "url": "https://tierlistmaps.com/s/g3171u6j07",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/spreadsheet-to-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/spreadsheet-to-chart/SKILL.md -o ~/.claude/skills/spreadsheet-to-chart/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/spreadsheet-to-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/spreadsheet-to-chart/SKILL.md -o ~/.agents/skills/spreadsheet-to-chart/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/spreadsheet-to-chart",
+        "cursor": "mkdir -p ~/.cursor/skills/spreadsheet-to-chart && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/spreadsheet-to-chart/SKILL.md -o ~/.cursor/skills/spreadsheet-to-chart/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/spreadsheet-to-chart"
+    },
+    {
+      "name": "mount-rushmore",
+      "title": "Mount Rushmore of anything",
+      "blurb": "The all-time four of any topic, carved into the mountain.",
+      "kind": "rushmore",
+      "prompt": "Make the Mount Rushmore of programming languages.",
+      "image": "examples/mount-rushmore.png",
+      "example": {
+        "mapId": "2gqUvcPMRJG9",
+        "url": "https://tierlistmaps.com/s/2j4nddx7or",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/mount-rushmore && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/mount-rushmore/SKILL.md -o ~/.claude/skills/mount-rushmore/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/mount-rushmore && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/mount-rushmore/SKILL.md -o ~/.agents/skills/mount-rushmore/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/mount-rushmore",
+        "cursor": "mkdir -p ~/.cursor/skills/mount-rushmore && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/mount-rushmore/SKILL.md -o ~/.cursor/skills/mount-rushmore/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/mount-rushmore"
+    },
+    {
+      "name": "linkedin-carousel",
+      "title": "LinkedIn carousel from a playbook",
+      "blurb": "A playbook or a thread becomes 3 to 8 tall cards, each exportable at 4:5 for a carousel.",
+      "kind": "cards",
+      "prompt": "Turn this cold email playbook into a LinkedIn carousel for AY Automate: <pasted playbook>.",
+      "image": "examples/linkedin-carousel.png",
+      "example": {
+        "mapId": "nomj6ahcAC5B",
+        "url": "https://tierlistmaps.com/s/0s6i77j6ib",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/linkedin-carousel && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/linkedin-carousel/SKILL.md -o ~/.claude/skills/linkedin-carousel/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/linkedin-carousel && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/linkedin-carousel/SKILL.md -o ~/.agents/skills/linkedin-carousel/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/linkedin-carousel",
+        "cursor": "mkdir -p ~/.cursor/skills/linkedin-carousel && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/linkedin-carousel/SKILL.md -o ~/.cursor/skills/linkedin-carousel/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/linkedin-carousel"
+    },
+    {
+      "name": "bingo-card",
+      "title": "Bingo card from a topic",
+      "blurb": "Meeting bingo, conference bingo, launch day bingo: 24 squares and a free center.",
+      "kind": "bingo",
+      "prompt": "Make an Apple keynote bingo card.",
+      "image": "examples/bingo-card.png",
+      "example": {
+        "mapId": "0cgyzWJ9Hudy",
+        "url": "https://tierlistmaps.com/s/pnp19382as",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/bingo-card && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bingo-card/SKILL.md -o ~/.claude/skills/bingo-card/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/bingo-card && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bingo-card/SKILL.md -o ~/.agents/skills/bingo-card/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/bingo-card",
+        "cursor": "mkdir -p ~/.cursor/skills/bingo-card && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/bingo-card/SKILL.md -o ~/.cursor/skills/bingo-card/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/bingo-card"
+    },
+    {
+      "name": "venn-diagram",
+      "title": "Venn diagram of anything",
+      "blurb": "Two, three or four overlapping sets, filled with logos or pictures in the right overlap.",
+      "kind": "venn",
+      "prompt": "Make a Venn diagram of AI coding tools: open source, runs in the terminal, works with any model.",
+      "image": "examples/venn-diagram.png",
+      "example": {
+        "mapId": "K11aEVXmBYX8",
+        "url": "https://tierlistmaps.com/s/xyclg1cf6t",
+        "agent": "Claude Code",
+        "date": "2026-12-08"
+      },
+      "install": {
+        "claude": "mkdir -p ~/.claude/skills/venn-diagram && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/venn-diagram/SKILL.md -o ~/.claude/skills/venn-diagram/SKILL.md",
+        "codex": "mkdir -p ~/.agents/skills/venn-diagram && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/venn-diagram/SKILL.md -o ~/.agents/skills/venn-diagram/SKILL.md",
+        "gemini": "gemini skills install https://github.com/walidboulanouar/tierlistmaps-skills --path skills/venn-diagram",
+        "cursor": "mkdir -p ~/.cursor/skills/venn-diagram && curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierlistmaps-skills/main/skills/venn-diagram/SKILL.md -o ~/.cursor/skills/venn-diagram/SKILL.md"
+      },
+      "source": "https://github.com/walidboulanouar/tierlistmaps-skills/tree/main/skills/venn-diagram"
+    }
+  ]
+}

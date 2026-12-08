@@ -1,0 +1,20 @@
+{
+  "agent": "claude",
+  "skill": "playlist-tier-list",
+  "prompt": "Here is my playlist export (Exportify CSV): \n\n\"Track Name\",\"Artist Name(s)\",\"Album Name\",\"Added At\"\n\"Midnight City\",\"M83\",\"Hurry Up, We're Dreaming\",\"2026-01-04T22:10:00Z\"\n\"Wait\",\"M83\",\"Hurry Up, We're Dreaming\",\"2026-01-04T22:12:00Z\"\n\"Outro\",\"M83\",\"Hurry Up, We're Dreaming\",\"2026-01-05T09:00:00Z\"\n\"Nightcall\",\"Kavinsky\",\"OutRun\",\"2026-01-06T21:30:00Z\"\n\"Odd Look\",\"Kavinsky\",\"OutRun\",\"2026-01-06T21:34:00Z\"\n\"Instant Crush\",\"Daft Punk, Julian Casablancas\",\"Random Access Memories\",\"2026-01-08T23:00:00Z\"\n\"Something About Us\",\"Daft Punk\",\"Discovery\",\"2026-01-08T23:05:00Z\"\n\"Digital Love\",\"Daft Punk\",\"",
+  "seconds": 41,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "Bash",
+    "mcp__tierlistmaps__show_map",
+    "Bash"
+  ],
+  "map_ids": [
+    "HPgVCQRSBk6h"
+  ],
+  "reply": "I made the tier list from your 40 tracks. It ranks 16 artists by how many tracks each has in the playlist. When a track lists more than one artist, I counted it for each of them: \"Instant Crush\" counts for Daft Punk and Julian Casablancas, and \"Starboy\" counts for The Weeknd and Daft Punk.\n\n| Tier | Artists |\n|---|---|\n| **S** | Tame Impala (7 tracks), Daft Punk (5) |\n| **A** | Frank Ocean (4) |\n| **B** | M83, Justice, The Weeknd, The xx (3 each) |\n| **C** | Kavinsky, Arctic Monkeys, Massive Attack, Bicep, Bonobo (2 each) |\n| **D** | Childish Gambino, Julian Casablancas (featured), Galimatias, Petit Biscuit (1 each) |\n\nI put two artists in S rather than just the top one, since 7 and 5 tracks are well ahead of everyone else. All 16 artists have a picture.\n\n- **Edit link:** https://tierlistmaps.com/m/HPgVCQRSBk6h?ref=mcp&client=claude-code#edit=<removed> (you can drag artists between tiers, click any text to change it, and download a PNG)\n- **PNG:** https://tierlistmaps.com/api/v1/maps/HPgVCQRSBk6h/png. I also saved a copy as `playlist-tier-list.png` in the current folder.\n\nThe site deletes the map 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

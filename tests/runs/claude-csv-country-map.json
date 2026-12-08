@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "csv-country-map",
+  "prompt": "Map this CSV of population density in Europe: \n\ncountry,code,year,people_per_km2\nMalta,MT,2024,1817.4\nNetherlands,NL,2024,529.5\nBelgium,BE,2024,389.1\nLuxembourg,LU,2024,261.8\nLiechtenstein,LI,2024,256.0\nGermany,DE,2024,236.4\nSwitzerland,CH,2024,226.0\nItaly,IT,2024,198.0\nDenmark,DK,2024,142.4\nCzechia,CZ,2024,141.2\nPoland,PL,2024,119.0\nPortugal,PT,2024,117.6\nT\u00fcrkiye,TR,2024,111.6\nAustria,AT,2024,111.3\nSlovakia,SK,2024,111.3\nFrance,FR,2024,108.5\nCyprus,CY,2024,105.8\nSlovenia,SI,2024,105.6\nHungary,HU,2024,104.8\nSpain,ES,2024,97.2\nAlbania,AL,2024,84.6\nRomania,RO,2024,81.3\nGreece,EL,2024,79.8\nIrelan",
+  "seconds": 22,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "QvQMpOvzU4HI"
+  ],
+  "reply": "I made the map: all 35 countries are colored by population density, with a legend from 3.8 to 1,817 people per km\u00b2 and the Eurostat source in the subtitle. I haven't looked at the rendered image, and no PNG has been saved yet.\n\n- **Edit link:** https://tierlistmaps.com/m/QvQMpOvzU4HI?ref=mcp&client=claude-code#edit=<removed> (you can drag anything, click any text to edit it, and download the PNG from there)\n- **PNG:** https://tierlistmaps.com/m/QvQMpOvzU4HI?download=png\n\nDecisions I made:\n- **Color bands:** I split the 35 countries into five equal groups of 7, darkest to lightest:\n  - **Darkest:** Malta to Switzerland (\u2265226 people per km\u00b2)\n  - **Next:** Italy to Austria, plus Slovakia (111\u2013198)\n  - **Middle:** France to Albania (85\u2013109)\n  - **Next:** Romania to Lithuania (46\u201381)\n  - **Lightest:** Montenegro to Iceland (\u226446)\n  \n  Slovakia went one band up because it has exactly the same value as Austria (111.3), so that band has 8 countries.\n- **Greece:** Eurostat writes Greece as \"EL\", so I changed it to the standard code \"GR\" so it shows on the map.\n- **Notes:** six labeled cards show the extremes and one middle example: Malta (densest), the Netherlands (densest on the mainland), Germany, France, Norway and Iceland (least dense).\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

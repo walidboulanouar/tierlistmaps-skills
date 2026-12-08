@@ -1,0 +1,15 @@
+{
+  "name": "tierlistmaps-skills",
+  "description": "20 free one-prompt skills for tierlistmaps.com: tier lists from any page, competitor 2x2s, maps from a CSV, alignment charts, stream overlays and more.",
+  "owner": { "name": "AY Automate", "email": "walid@ayautomate.com" },
+  "plugins": [
+    {
+      "name": "tierlistmaps-skills",
+      "source": "./",
+      "description": "20 one-prompt skills that make tier lists, 2x2 maps, maps of countries and charts on tierlistmaps.com, each ending with an edit link and a PNG.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["tier list", "2x2", "map", "charts", "skills"]
+    }
+  ]
+}

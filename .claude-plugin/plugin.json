@@ -1,0 +1,11 @@
+{
+  "name": "tierlistmaps-skills",
+  "version": "1.0.0",
+  "description": "20 one-prompt skills that make tier lists, 2x2 maps, maps of countries and charts on tierlistmaps.com, each ending with an edit link and a PNG.",
+  "author": { "name": "AY Automate", "email": "walid@ayautomate.com", "url": "https://tierlistmaps.com" },
+  "homepage": "https://tierlistmaps.com/skills",
+  "repository": "https://github.com/walidboulanouar/tierlistmaps-skills",
+  "license": "MIT",
+  "keywords": ["tier list", "2x2", "map", "charts", "skills", "mcp"],
+  "mcpServers": { "tierlistmaps": { "type": "http", "url": "https://tierlistmaps.com/mcp" } }
+}

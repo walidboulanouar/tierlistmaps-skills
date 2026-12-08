@@ -1,0 +1,14 @@
+framework,homepage,github_stars,forks,open_issues_and_prs
+react,https://react.dev,252521,52145,1733
+vue,https://vuejs.org/,55306,9317,966
+angular,https://angular.dev,101755,28050,992
+svelte,https://svelte.dev,90334,5999,1012
+solid,https://solidjs.com,37119,1234,86
+preact,https://preactjs.com,39053,2446,42
+astro,https://astro.build,64618,3973,141
+next.js,https://nextjs.org,144039,32683,4206
+nuxt,https://nuxt.com,61213,5863,508
+remix,https://remix.run,33576,2807,113
+ember.js,https://emberjs.com,22570,4159,291
+alpine,https://alpinejs.dev,32064,1491,42
+# source: GitHub REST API, fetched 8 Dec 2026

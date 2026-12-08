@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "alignment-chart",
+  "prompt": "Make an alignment chart of the main characters of The Office (US), and open it to a crowd vote. Use the alignment-chart skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 44,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "eHZDlupPyvH8"
+  ],
+  "reply": "I made the alignment chart of The Office (US) with 15 characters, each with a picture and a one-line reason, and opened it to a crowd vote.\n\n| | Lawful | Neutral | Chaotic |\n|---|---|---|---|\n| **Good** | Oscar, Toby | Pam, Erin | Michael, Andy |\n| **Neutral** | Dwight | Stanley, Phyllis | Jim, Kevin, Kelly |\n| **Evil** | Angela | Ryan | Creed |\n\nTwo placements people may argue with: Dwight is Lawful Neutral rather than Lawful Evil (\"follows every rule, many of them his own\"), and Jim is Chaotic Neutral because of the pranks.\n\n- **Crowd vote:** https://alignmentchart.app/chart/test-the-office-us-alignment-chart. Anyone with the link can vote, square by square and without an account. It opens one square at a time. The address starts with `test-`, which might mean the site made it as a test chart rather than a normal public one. I haven't checked, so open it once before you share it.\n- **Edit link:** https://tierlistmaps.com/m/eHZDlupPyvH8#edit=<removed>. You can drag characters to other squares, change any text and export the image.\n- **PNG:** https://tierlistmaps.com/m/eHZDlupPyvH8?download=png\n\nThe chart is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

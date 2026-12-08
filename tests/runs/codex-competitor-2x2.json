@@ -1,0 +1,34 @@
+{
+  "agent": "codex",
+  "skill": "competitor-2x2",
+  "prompt": "Make a competitor 2x2 for linear.app. Use the competitor-2x2 skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 135,
+  "tool_calls": [
+    "shell: /bin/zsh -lc 'cat .agents/skills/competitor-2x2/SKILL.md; cat /Users/boulanouarw",
+    "shell: /bin/zsh -lc 'aside guide'",
+    "shell: /bin/zsh -lc 'aside guide'",
+    "shell: /bin/zsh -lc 'aside --agent codex --title \"Linear competitor research\" \"Research",
+    "create_map",
+    "shell: /bin/zsh -lc \"curl -fsSL https://tierlistmaps.com/api/openapi.json -o /tmp/tlm-o",
+    "add_items",
+    "shell: /bin/zsh -lc \"python3 -c 'import playwright; print(playwright.__file__)'; ls \\\"/",
+    "shell: /bin/zsh -lc 'curl -fsSL https://raw.githubusercontent.com/walidboulanouar/tierl",
+    "shell: /bin/zsh -lc 'aside guide repl'",
+    "shell: /bin/zsh -lc \"aside skills list; curl -fsSL https://tierlistmaps.com/m/p16TGr9gP",
+    "shell: /bin/zsh -lc \"aside repl --agent codex --title \\\"Verify Linear map\\\" 'await open",
+    "shell: /bin/zsh -lc \"curl -fsSL https://tierlistmaps.com/modes/quadrant.js | rg -n 'ite",
+    "shell: /bin/zsh -lc \"curl -fsSL https://tierlistmaps.com/editor.js | rg -n 'item.y|it.y",
+    "shell: /bin/zsh -lc \"mkdir -p artifacts && aside repl --agent codex --title \\\"Export Li",
+    "shell: /bin/zsh -lc \"pwd; ls -l artifacts; curl -fsSL https://tierlistmaps.com/m/p16TGr",
+    "shell: /bin/zsh -lc \"curl -fsSL https://tierlistmaps.com/m/p16TGr9gPoIU | rg -o 'src=\\\"",
+    "shell: /bin/zsh -lc \"curl -fsSL https://tierlistmaps.com/editor.js | rg -n 'quad|\\\\.y \\",
+    "show_map",
+    "shell: /bin/zsh -lc 'ls -l artifacts /tmp/linear-map-preview.png'",
+    "shell: /bin/zsh -lc \"python3 - <<'PY'\nfrom playwright.sync_api import sync_playwright\nw"
+  ],
+  "map_ids": [
+    "p16TGr9gPoIU"
+  ],
+  "reply": "## Linear competitor 2\u00d72\n\n[Edit the map](https://tierlistmaps.com/m/p16TGr9gPoIU?ref=mcp&client=codex#edit=<removed>) \u00b7 [Download PNG](https://tierlistmaps.com/m/p16TGr9gPoIU?download=png)\n\nLinear sits on the software development side, with a more prescribed workflow than Jira, Azure Boards, or YouTrack. I chose two buyer trade-offs for the map: **software development to cross-functional work** and **prescribed to tailorable workflows**. The placements are qualitative judgments based on public product and pricing pages.\n\n| Product | Why it sits there |\n|---|---|\n| **Linear** | Issues, cycles, and projects give product and engineering teams a ready-made workflow. [Linear](https://linear.app/) |\n| **Shortcut** | Stories, iterations, and epics give software teams a built-in planning structure. [Shortcut](https://www.shortcut.com/) |\n| **GitHub Projects** | Planning sits alongside repositories, issues, and pull requests, with custom fields and views. [GitHub Docs](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) |\n| **Plane** | Cycles and work items anchor it in software delivery, with custom work item types and workflows adding flexibility. [Plane](https://plane.so/) |\n| **Azure Boards** | Backlogs and sprints center on software delivery, with configurable work items and processes. [Microsoft Azure](https://azure.microsoft.com/en-us/products/devops/boards) |\n| **YouTrack** | Issue tracking and agile boards serve engineering teams, with custom workflows for teams that want more control. [JetBrains](https://www.jetbrains.com/youtrack/) |\n| **Jira** | Configurable workflows support software delivery and extend to other departments. [Atlassian](https://www.atlassian.com/software/jira) |\n| **Trello** | Boards, lists, and cards give many kinds of teams a simple structure for coordinating tasks. [Trello](https://trello.com/) |\n| **Asana** | Forms, rules, and portfolios support coordination across departments. [Asana](https://asana.com/features) |\n| **ClickUp** | Custom statuses, fields, and views let different departments shape workflows in a shared workspace. [ClickUp](https://clickup.com/features) |\n| **monday.com** | Configurable boards, automations, and dashboards support processes across operations, marketing, and other teams. [monday.com](https://monday.com/work-management) |\n\nThe site\u2019s PNG export succeeded. The map expires seven days after its last edit, so download the PNG to keep a copy.",
+  "date": "2026-12-08"
+}

@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "bingo-card",
+  "prompt": "Make an Apple keynote bingo card. Use the bingo-card skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 18,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "0cgyzWJ9Hudy"
+  ],
+  "reply": "I made your Apple keynote bingo card. It's a 5x5 grid with 24 squares around a free center square that reads **Tim says \"incredible\"**.\n\n- **Edit link:** https://tierlistmaps.com/m/0cgyzWJ9Hudy?ref=mcp&client=claude-code#edit=<removed>\n  During the keynote, click a square to stamp it. You can also click any text to change it, or drag squares around.\n- **PNG:** https://tierlistmaps.com/m/0cgyzWJ9Hudy?download=png\n\nThe squares mix things that happen at almost every keynote with long shots, so getting a line is possible but not guaranteed:\n\n- **Near-certain:** \"Good morning!\", Our best iPhone ever, Drone shot of Apple Park, Carbon neutral pledge, Pre-orders this Friday, \"We think you're going to love it\"\n- **Likely:** Titanium, Apple Intelligence, \"Pro\" camera system, Unlabeled bar chart, New chip: M-something, Health study results, Emergency SOS story, New Apple Watch band, Action button, USB-C mentioned, Faster than 98% of PCs, New color: some blue, Siri gets smarter, Spatial video\n- **Long shots:** One more thing\u2026, Craig's hair joke, Price unchanged, Stock dips during event\n\nThe site deletes the card 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

@@ -1,0 +1,37 @@
+{
+  "agent": "claude",
+  "skill": "classroom-activity",
+  "prompt": "Make a sorting activity for my 6th grade science class: students sort the eight planets and Pluto into rocky planets, gas giants and ice giants. Use the classroom-activity skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 122,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "ToolSearch",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "Bash",
+    "Read",
+    "Bash",
+    "Write",
+    "ToolSearch",
+    "mcp__tierlistmaps__update_map",
+    "Bash",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "mcp__tierlistmaps__update_items",
+    "Bash",
+    "Read",
+    "Bash",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "VXqCpdKE4Aoo"
+  ],
+  "reply": "Your planet sorting activity is ready. Students drag nine worlds, each with a NASA photo, into four rows: **Rocky, Gas, Ice, Dwarf**. I added the \"Dwarf\" row so Pluto has a correct place. The subtitle says \"Rocky planet, gas giant, ice giant, or dwarf planet?\" so students know what the short row names mean.\n\n**Class session** (code **TGG3K2**, open until tomorrow, Dec 9, about 12:03 UTC):\n- **Student join link:** https://tierlistmaps.com/join/TGG3K2. Students open it and type their name.\n- **QR code to show on the board:** https://tierlistmaps.com/class/TGG3K2/qr.svg\n- **Printable worksheet (PDF):** https://tierlistmaps.com/class/TGG3K2/worksheet.pdf\n- **Teacher view with class results:** https://tierlistmaps.com/class/TGG3K2#key=<removed>. Keep this one private.\n\nI started a first session (code 3RRN69) before I shortened the row names. Ignore it and use **TGG3K2**.\n\n**Answer key:**\n- **Rocky:** Mercury, Venus, Earth, Mars\n- **Gas giants:** Jupiter, Saturn\n- **Ice giants:** Uranus, Neptune\n- **Dwarf planet:** Pluto\n\n**Your copy:**\n- **Edit link:** https://tierlistmaps.com/m/VXqCpdKE4Aoo#edit=<removed>. You can drag items, click any text to change it, and download a PNG.\n- **PNG of the blank board:** https://tierlistmaps.com/api/v1/maps/VXqCpdKE4Aoo/png. A copy is saved at `solar-system-sort.png` in the working folder.\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

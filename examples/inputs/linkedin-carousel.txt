@@ -1,0 +1,10 @@
+Cold email playbook (what we run every week)
+
+1. Start from a signal, not a list. Only email companies where something just changed: a new hire in the role you sell to, a funding round, a job post that names the problem you solve. Tools: LinkedIn Sales Navigator, Crunchbase.
+2. Write the first line about them, not you. One sentence that proves you looked: the job post, the launch, the hire. If you can't write it, skip the account.
+3. One ask, and make it small. Not "15 minutes to chat". Ask a yes or no question they can answer from their phone.
+4. Three emails, then stop. Day 1, day 4, day 10. Each follow-up adds something new: a teardown, a short Loom, a relevant example. No "bumping this".
+5. Send from a warmed domain. A separate domain, warmed for weeks, with SPF, DKIM and DMARC set. Never from the main company domain. Tools: Google Workspace, Instantly.
+6. Read every reply the same day. Positive replies get a calendar link within the hour. "Not now" gets a reminder in 90 days. "Remove me" gets removed, today.
+
+Rule of thumb: if the email would still make sense sent to anyone else, delete it.

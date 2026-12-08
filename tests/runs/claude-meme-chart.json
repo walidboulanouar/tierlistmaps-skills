@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "meme-chart",
+  "prompt": "Make the bell curve meme about database choice: the dumb guy and the genius both say \"just use Postgres\". Use the meme-chart skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 18,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "mRNjafNYQXHo"
+  ],
+  "reply": "I made the bell curve meme. All 7 logos loaded and were placed with no errors. I haven't seen the rendered image, so open the link to check the layout.\n\n**\"Choosing a database\"**\n- **Intern** (left): \"just use Postgres\", with the Postgres logo\n- **Senior Architect** (middle): \"No! Document stores scale horizontally, add Redis for cache, Kafka for events, a vector DB for AI, ClickHouse for analytics...\", with the MongoDB, Redis, Kafka, Pinecone and ClickHouse logos\n- **Principal Engineer** (right): \"just use Postgres\", with the Postgres logo\n- **Footer:** \"It has JSONB, pgvector and LISTEN/NOTIFY. You'll be fine.\"\n\n**Edit link:** https://tierlistmaps.com/m/mRNjafNYQXHo#edit=<removed>\nYou can drag anything around, click any text to change it, and download the image from there.\n\n**PNG:** https://tierlistmaps.com/m/mRNjafNYQXHo?download=png (opens the meme and downloads it as a PNG)\n\nThe site deletes the meme 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

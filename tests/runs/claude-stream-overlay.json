@@ -1,0 +1,17 @@
+{
+  "agent": "claude",
+  "skill": "stream-overlay",
+  "prompt": "Set up a live tier list vote of the Pokemon starters for my stream tonight. Use the stream-overlay skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 21,
+  "tool_calls": [
+    "Skill",
+    "Bash",
+    "Bash",
+    "Bash"
+  ],
+  "map_ids": [
+    "edKJ8sj2mAaq"
+  ],
+  "reply": "The live tier list vote is ready. It uses the \"Pok\u00e9mon starters tier list\" template with all 30 starters, one round each, a 20-second timer and the most-voted starters first. That's about 10\u201315 minutes of voting in total.\n\n**Join code: `3AV4BD`**\n\n| What | Link |\n|---|---|\n| \ud83c\udfae **Host controls** (keep this private) | https://tierlistmaps.com/live/3AV4BD/host#key=<removed> |\n| \ud83d\udcfa **OBS overlay** | https://tierlistmaps.com/m/edKJ8sj2mAaq/live?vote=3AV4BD |\n| \ud83d\udcf1 **Join link for chat** | https://tierlistmaps.com/join/3AV4BD |\n| \ud83d\udd33 **QR code** | https://tierlistmaps.com/live/3AV4BD/qr.svg |\n| \u270f\ufe0f **Edit link for the final map** | https://tierlistmaps.com/m/edKJ8sj2mAaq#edit=<removed> |\n\n**Setup before going live:**\n1. In OBS or Streamlabs, add a **Browser Source** with the overlay URL. Set it to 1920\u00d71080 and turn off \"Shutdown source when not visible.\" It updates within about a second of each vote.\n2. Put the QR code and/or the join link in chat so viewers can vote from their phones. They don't need an account.\n3. Open the host link in a separate browser tab and press **Next round** for each starter.\n\n**Important:** the session expires on **2026-12-09 at 12:05 UTC** (that's 24 hours after setup), so it covers tonight.\n\n**After the stream:** download the finished tier list as a PNG from https://tierlistmaps.com/api/v1/maps/edKJ8sj2mAaq/png, or open the edit link to adjust it first. The map is deleted 7 days after its last edit, so download the PNG if you want to keep it.\n\nI kept the vote off the public tierlistmaps.com/live/now listing, so only people with your code can join.",
+  "date": "2026-12-08"
+}

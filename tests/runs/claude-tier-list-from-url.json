@@ -1,0 +1,24 @@
+{
+  "agent": "claude",
+  "skill": "tier-list-from-url",
+  "prompt": "Make a tier list from https://en.wikipedia.org/wiki/List_of_Pixar_films (feature films only), ranked by how well each one holds up. Use the tier-list-from-url skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 97,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "WebFetch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "ToolSearch",
+    "mcp__tierlistmaps__update_items",
+    "Bash",
+    "Bash",
+    "mcp__tierlistmaps__show_map",
+    "Read"
+  ],
+  "map_ids": [
+    "suCLSablkdOV"
+  ],
+  "reply": "I made the tier list. It has every Pixar feature film on the Wikipedia list that's already out. I left the upcoming ones off.\n\n- **Edit link:** https://tierlistmaps.com/m/suCLSablkdOV?ref=mcp&client=claude-code#edit=<removed> (you can drag films to other tiers, change any text, and export a PNG)\n- **PNG:** https://tierlistmaps.com/api/v1/maps/suCLSablkdOV/png, also saved as `pixar-tier-list.png` in the working directory\n\n**The ranking:**\n- **S:** Toy Story, Ratatouille, WALL-E, The Incredibles\n- **A:** Toy Story 2, Finding Nemo, Monsters, Inc., Up, Toy Story 3, Inside Out, Coco\n- **B:** A Bug's Life, Soul, Toy Story 4, Inside Out 2, Turning Red, Luca, Monsters University, Cars, Incredibles 2\n- **C:** Finding Dory, Brave, Onward, Elemental, Elio, Cars 3\n- **D:** Cars 2, The Good Dinosaur, Lightyear\n\n**Choices I made for you:**\n- Hoppers and Toy Story 5 both came out in 2026, so it's too soon to say whether they hold up. They sit in an \"Unranked\" row, ready to drag into a tier.\n- The four films only announced (Gatto, Ghost Market, Incredibles 3 and Coco 2) are left out.\n\nMost pictures are posters found by web search. The first search for Brave found nothing, so I ran a second one and it now has a picture. The Cars 3 picture may not be its real poster, so check it before you share.\n\nThe map is deleted 7 days after its last edit, so keep the PNG if you want it longer.",
+  "date": "2026-12-08"
+}

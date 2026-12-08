@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "skill": "csv-country-map",
+  "prompt": "Map this CSV of population density in Europe: \n\ncountry,code,year,people_per_km2\nMalta,MT,2024,1817.4\nNetherlands,NL,2024,529.5\nBelgium,BE,2024,389.1\nLuxembourg,LU,2024,261.8\nLiechtenstein,LI,2024,256.0\nGermany,DE,2024,236.4\nSwitzerland,CH,2024,226.0\nItaly,IT,2024,198.0\nDenmark,DK,2024,142.4\nCzechia,CZ,2024,141.2\nPoland,PL,2024,119.0\nPortugal,PT,2024,117.6\nT\u00fcrkiye,TR,2024,111.6\nAustria,AT,2024,111.3\nSlovakia,SK,2024,111.3\nFrance,FR,2024,108.5\nCyprus,CY,2024,105.8\nSlovenia,SI,2024,105.6\nHungary,HU,2024,104.8\nSpain,ES,2024,97.2\nAlbania,AL,2024,84.6\nRomania,RO,2024,81.3\nGreece,EL,2024,79.8\nIrelan",
+  "seconds": 28,
+  "tool_calls": [
+    "shell: /bin/zsh -lc 'cat .agents/skills/csv-country-map/SKILL.md'",
+    "create_map",
+    "set_levels",
+    "add_items",
+    "update_map",
+    "show_map"
+  ],
+  "map_ids": [
+    "ss0TWoRtFx8S"
+  ],
+  "reply": "Mapped 2024 population density for all 35 countries in your CSV. The legend shows five density ranges in people per km\u00b2. Austria and Slovakia share a color because both have 111.3 people per km\u00b2.\n\n[Edit the map](https://tierlistmaps.com/m/ss0TWoRtFx8S?ref=mcp&client=codex#edit=<removed>) \u00b7 [Download PNG](https://tierlistmaps.com/m/ss0TWoRtFx8S?download=png)\n\nThe map expires seven days after its last edit. Download the PNG to keep a copy.",
+  "date": "2026-12-08"
+}

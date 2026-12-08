@@ -1,0 +1,18 @@
+{
+  "agent": "gemini",
+  "skill": "mount-rushmore",
+  "prompt": "Make the Mount Rushmore of programming languages. Use the mount-rushmore skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 106,
+  "tool_calls": [
+    "update_topic x4",
+    "activate_skill x1",
+    "mcp_tierlistmaps_create_map x1",
+    "mcp_tierlistmaps_add_items x1",
+    "mcp_tierlistmaps_show_map x1"
+  ],
+  "map_ids": [
+    "h4zoHnkjnQe2"
+  ],
+  "reply": "**The Mount Rushmore of Programming Languages** has been carved into stone:\n\n1. **C** \u2013 Foundational Systems\n2. **C++** \u2013 High Performance & Engines\n3. **Python** \u2013 AI & Readability\n4. **JavaScript** \u2013 The Web & Beyond\n\n*(Honorable mentions in the tray: Rust, Java, Go, TypeScript)*\n\n- **Edit link:** [Open and Edit Map](https://tierlistmaps.com/m/h4zoHnkjnQe2?ref=mcp&client=gemini-cli-mcp-client#edit=<removed>)\n- **PNG Download:** [Download PNG](https://tierlistmaps.com/m/h4zoHnkjnQe2?ref=mcp&client=gemini-cli-mcp-client&download=png#edit=<removed>)\n\n*Note: Maps are kept for 7 days after the last edit, so make sure to download your PNG!*",
+  "date": "2026-12-08"
+}

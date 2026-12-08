@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "venn-diagram",
+  "prompt": "Make a Venn diagram of AI coding tools: open source, runs in the terminal, works with any model. Use the venn-diagram skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 34,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "K11aEVXmBYX8"
+  ],
+  "reply": "I made the Venn diagram: **\"AI coding tools: where's the sweet spot?\"** It has three circles (Open source, Runs in the terminal, Works with any model) and 17 tools. I placed them from what I already know and didn't look anything up, so a few could be out of date.\n\n**All three (the center):** Aider, OpenCode, Goose, OpenHands, Plandex\n\n**Two of the three:**\n- **Open source and terminal:** Codex CLI, Gemini CLI. Both mostly use their own company's models.\n- **Open source and any model, but not mainly a terminal tool:** Cline, Roo Code, Continue, Kilo Code, Zed, Tabby\n\n**Only one:**\n- **Terminal only:** Claude Code, Amp, Warp\n- **Any model only:** Cursor\n\nSome placements were judgement calls:\n- **Codex CLI** can connect to other model providers, so it could arguably go in the center. I kept it out because it's built mainly for OpenAI models.\n- **Cursor** offers many models but isn't fully bring-your-own-model, so its spot is debatable.\n- **Continue, Kilo Code and Cline** now have terminal versions too, but I placed them by their main form, which is an editor extension.\n- I left out tools I wasn't sure about, such as GitHub Copilot and Charm's Crush (I wasn't sure its licence counts as open source).\n\nNo logo was found for Goose or Roo Code, so they show as letter tiles. You can drag any item and edit any text in the editor.\n\n- **Edit link:** https://tierlistmaps.com/m/K11aEVXmBYX8?ref=mcp&client=claude-code#edit=<removed>\n- **PNG:** https://tierlistmaps.com/m/K11aEVXmBYX8?download=png\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "spreadsheet-to-chart",
+  "prompt": "Turn this into a chart: \n\nframework,homepage,github_stars,forks,open_issues_and_prs\nreact,https://react.dev,252521,52145,1733\nvue,https://vuejs.org/,55306,9317,966\nangular,https://angular.dev,101755,28050,992\nsvelte,https://svelte.dev,90334,5999,1012\nsolid,https://solidjs.com,37119,1234,86\npreact,https://preactjs.com,39053,2446,42\nastro,https://astro.build,64618,3973,141\nnext.js,https://nextjs.org,144039,32683,4206\nnuxt,https://nuxt.com,61213,5863,508\nremix,https://remix.run,33576,2807,113\nember.js,https://emberjs.com,22570,4159,291\nalpine,https://alpinejs.dev,32064,1491,42\n# source: GitHub RE",
+  "seconds": 24,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "MHdjvTTyPW8g"
+  ],
+  "reply": "I made a leaderboard of the 12 frameworks ranked by GitHub stars, titled **\"React has 1.75x the GitHub stars of runner-up Next.js\"**. I used a leaderboard because each framework has one exact headline number. Each row also shows that framework's exact forks and open issues/PRs underneath, and the subtitle cites your source (GitHub REST API, 8 Dec 2026). All 12 logos loaded.\n\nThe ranking runs React (252,521), Next.js, Angular, Svelte, Astro, Nuxt, Vue, Preact, Solid, Remix, Alpine, Ember.js (22,570). Next.js has the most open issues/PRs at 4,206, more than twice React's 1,733.\n\n- **Edit link:** https://tierlistmaps.com/m/MHdjvTTyPW8g?ref=mcp&client=claude-code#edit=<removed>. You can click any text to change it.\n- **PNG:** https://tierlistmaps.com/m/MHdjvTTyPW8g?download=png\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}

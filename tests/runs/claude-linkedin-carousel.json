@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "skill": "linkedin-carousel",
+  "prompt": "Turn this cold email playbook into a LinkedIn carousel for AY Automate: \n\nCold email playbook (what we run every week)\n\n1. Start from a signal, not a list. Only email companies where something just changed: a new hire in the role you sell to, a funding round, a job post that names the problem you solve. Tools: LinkedIn Sales Navigator, Crunchbase.\n2. Write the first line about them, not you. One sentence that proves you looked: the job post, the launch, the hire. If you can't write it, skip the account.\n3. One ask, and make it small. Not \"15 minutes to chat\". Ask a yes or no question they can ",
+  "seconds": 25,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "nomj6ahcAC5B"
+  ],
+  "reply": "I made your carousel: 6 cards, one for each play, branded AY Automate. I haven't seen the rendered cards, so check them in the editor before you post.\n\n- **Edit link:** https://tierlistmaps.com/m/nomj6ahcAC5B?ref=mcp&client=claude-code#edit=<removed>\n- **PNG:** https://tierlistmaps.com/m/nomj6ahcAC5B?download=png\n\n| Card | Tag | Title | Big number |\n|---|---|---|---|\n| Play 01 | SIGNAL | Start from a signal, not a list (logos: LinkedIn, Crunchbase) | none |\n| Play 02 | COPY | First line about them, not you (dark card) | none |\n| Play 03 | ASK | One ask. Make it small. | **1** ask per email |\n| Play 04 | TIMING | Three emails, then stop | **3** emails: day 1, day 4, day 10 |\n| Play 05 | DOMAIN | Send from a warmed domain (logos: Google Workspace, Instantly) | none |\n| Play 06 | REPLIES | Read every reply the same day | **< 1 hour** to send a calendar link |\n\n- **Big numbers:** I only used figures from your text and left them off cards 1, 2 and 5 rather than make numbers up.\n- **What I wrote:** I split each play into 3 to 4 steps, with the key one highlighted. I also added a one-line rule to each card. Those six rules are my wording, not yours, so check that they sound like you.\n- **Your rule of thumb** (\"if the email would still make sense sent to anyone else, delete it\") is the line under the title.\n\n**To post it:** open the edit link and click Download, then export each card on its own at 4:5. Upload them in order (01 to 06) as a LinkedIn document post. You can click any text in the editor to change it.\n\nThe map is deleted 7 days after its last edit, so download the PNGs to keep them.",
+  "date": "2026-12-08"
+}

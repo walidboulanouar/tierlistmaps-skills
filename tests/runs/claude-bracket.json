@@ -1,0 +1,21 @@
+{
+  "agent": "claude",
+  "skill": "bracket",
+  "prompt": "Make an 8-snack bracket and pick the winners yourself: pizza, tacos, sushi, ramen, burgers, dumplings, fries, nachos. Use the bracket skill. Do not ask me questions: decide yourself and finish.",
+  "seconds": 43,
+  "tool_calls": [
+    "Skill",
+    "ToolSearch",
+    "mcp__tierlistmaps__create_map",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__add_items",
+    "mcp__tierlistmaps__show_map"
+  ],
+  "map_ids": [
+    "HsWc7f3PMiaa"
+  ],
+  "reply": "**Pizza wins.** I picked every matchup by one rule: which snack is tastier at 2am. I seeded them myself, strongest first: 1 Pizza, 2 Tacos, 3 Burgers, 4 Ramen, 5 Dumplings, 6 Fries, 7 Nachos, 8 Sushi.\n\n**Round 1**\n- Pizza beat Sushi. Sushi is not a 2am food.\n- Dumplings beat Ramen (an upset). You can eat them without a stove or a spoon.\n- Tacos beat Nachos. Same ingredients, but tacos are easier to eat with your hands.\n- Fries beat Burgers (an upset). Fries win on grease per minute.\n\n**Semifinals**\n- Pizza beat Dumplings. Cold pizza still counts as food.\n- Tacos beat Fries. A taco is a full meal and fries are a side.\n\n**Final**\n- Pizza beat Tacos. It's good hot, cold, or reheated, and it's the classic 2am order.\n\nThe chart is a tree with the champion at the top, and every box has a picture.\n\n- **Edit link:** https://tierlistmaps.com/m/HsWc7f3PMiaa?ref=mcp&client=claude-code#edit=<removed> (you can drag boxes, change any text and export)\n- **PNG:** https://tierlistmaps.com/m/HsWc7f3PMiaa?download=png\n\nThe map is deleted 7 days after its last edit, so download the PNG if you want to keep it.",
+  "date": "2026-12-08"
+}
